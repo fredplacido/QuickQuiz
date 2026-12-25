@@ -206,4 +206,4 @@ The demonstration is intended to showcase the project's design, functionality, a
 
 **QuickQuiz | Quality-Driven Learning & Knowledge Assessment**
 
-*Originally co-developed by Frederico Romão and Bruno.*
+*Originally co-developed by Frederico Romão and Bruno Machado.*
