@@ -16,6 +16,9 @@ The application combines **quality assurance, process improvement, and workflow 
 
 ### 👉 [Launch QuickQuiz](https://fredplacido.github.io/QuickQuiz/)
 
+<img width="959" height="496" alt="image" src="https://github.com/user-attachments/assets/0e528dcd-f896-4409-888e-61e1eae44718" />
+
+
 Experience an interactive recreation of the original application, featuring fictional analyst teams, simulated quality improvement priorities, and automatically selected quiz questions.
 
 > **Portfolio Notice**
